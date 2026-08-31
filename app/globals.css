@@ -1,0 +1,268 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #07111f;
+  color: white;
+}
+
+body {
+  min-height: 100vh;
+}
+
+.page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 20% 10%, #123d66 0, transparent 30%),
+    radial-gradient(circle at 80% 20%, #102e55 0, transparent 30%),
+    #07111f;
+}
+
+.navbar {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 7%;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 20px;
+  font-weight: 800;
+}
+
+.brandIcon {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: #2388ff;
+  box-shadow: 0 10px 35px rgba(35, 136, 255, 0.4);
+}
+
+.languageButton {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  padding: 10px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.hero {
+  width: min(1100px, 92%);
+  margin: auto;
+  padding: 80px 0;
+}
+
+.badge {
+  display: inline-block;
+  padding: 9px 14px;
+  border-radius: 999px;
+  background: rgba(35, 136, 255, 0.12);
+  color: #70b7ff;
+  border: 1px solid rgba(35, 136, 255, 0.3);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: clamp(44px, 8vw, 82px);
+  line-height: 0.95;
+  margin: 24px 0;
+  letter-spacing: -4px;
+}
+
+.subtitle {
+  max-width: 680px;
+  color: #aab8ca;
+  font-size: 20px;
+  line-height: 1.6;
+}
+
+.studio {
+  margin-top: 55px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.card {
+  background: rgba(12, 29, 49, 0.82);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  padding: 28px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.3);
+}
+
+.card h2 {
+  font-size: 18px;
+  margin: 0 0 18px;
+}
+
+.uploadBox {
+  min-height: 240px;
+  border: 2px dashed rgba(255, 255, 255, 0.18);
+  border-radius: 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  margin-bottom: 28px;
+}
+
+.uploadIcon {
+  width: 58px;
+  height: 58px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #2388ff;
+  font-size: 32px;
+}
+
+.uploadBox span {
+  color: #8291a4;
+  font-size: 13px;
+}
+
+.preview {
+  margin-bottom: 28px;
+}
+
+.preview img {
+  width: 100%;
+  max-height: 330px;
+  object-fit: cover;
+  border-radius: 18px;
+  display: block;
+}
+
+.removeButton {
+  margin-top: 10px;
+  width: 100%;
+  padding: 11px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: transparent;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+textarea {
+  width: 100%;
+  resize: vertical;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #071523;
+  color: white;
+  border-radius: 15px;
+  padding: 16px;
+  font-size: 15px;
+  outline: none;
+  margin-bottom: 15px;
+}
+
+textarea:focus {
+  border-color: #2388ff;
+}
+
+.generateButton {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  border-radius: 14px;
+  background: #2388ff;
+  color: white;
+  font-size: 16px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.generateButton:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.error {
+  background: rgba(255, 70, 70, 0.12);
+  border: 1px solid rgba(255, 70, 70, 0.3);
+  color: #ff9a9a;
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+}
+
+.resultCard {
+  min-height: 520px;
+}
+
+.emptyResult {
+  min-height: 430px;
+  border-radius: 18px;
+  border: 1px dashed rgba(255, 255, 255, 0.13);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #8291a4;
+  padding: 30px;
+}
+
+.play {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: rgba(35, 136, 255, 0.16);
+  color: #62adff;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.video {
+  width: 100%;
+  max-height: 450px;
+  border-radius: 18px;
+  background: black;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #66768b;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 800px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .hero {
+    padding: 50px 0;
+  }
+
+  .studio {
+    grid-template-columns: 1fr;
+  }
+
+  h1 {
+    letter-spacing: -2px;
+  }
+  }
